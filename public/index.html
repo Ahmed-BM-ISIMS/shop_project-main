@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepUp - Premium Footwear</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-shoe-prints"></i> StepUp</h1>
+                <p class="tagline">Walk in Style</p>
+            </div>
+            
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#" class="active" data-category="all">Home</a></li>
+                    <li><a href="#" data-category="Men">Men</a></li>
+                    <li><a href="#" data-category="Women">Women</a></li>
+                    <li><a href="#" data-category="Kids">Kids</a></li>
+                    <li><a href="#" data-category="Sports">Sports</a></li>
+                    <li id="admin-link" style="display: none;"><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <div class="auth-display" id="auth-display">
+                    <!-- Will be populated by JavaScript -->
+                    <a href="login.html" class="auth-link">Login</a>
+                    <a href="signup.html" class="auth-link signup">Sign Up</a>
+                </div>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart" id="cart-toggle"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero">
+                <h2>Step Into Comfort & Style</h2>
+                <p>Discover the latest collection of premium footwear for every occasion</p>
+                <button class="btn-primary" id="explore-btn">Explore Collection</button>
+            </section>
+            
+            <!-- Categories Section -->
+            <section class="categories">
+                <h3>Shop By Category</h3>
+                <div class="category-buttons">
+                    <button class="category-btn active" data-category="all">All Products</button>
+                    <button class="category-btn" data-category="Men">Men's Shoes</button>
+                    <button class="category-btn" data-category="Women">Women's Shoes</button>
+                    <button class="category-btn" data-category="Kids">Kids' Shoes</button>
+                    <button class="category-btn" data-category="Sports">Sports Shoes</button>
+                </div>
+            </section>
+            
+            <!-- Product Grid Section -->
+            <section class="products-section">
+                <h3>Featured Products</h3>
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be loaded dynamically via AJAX -->
+                    <div class="loading-spinner">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Loading products...</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be loaded from localStorage -->
+            <p class="empty-cart-message">Your cart is empty</p>
+        </div>
+        
+        <div class="cart-summary">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn-checkout" id="checkout-btn">Proceed to Checkout</button>
+            <button class="btn-clear-cart" id="clear-cart">Clear Cart</button>
+        </div>
+    </div>
+    
+    <!-- Overlay for cart sidebar -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-shoe-prints"></i> StepUp</h4>
+                    <p>Premium footwear for every step of your journey.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Shoe Street, Footwear City</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@stepup.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 StepUp Footwear. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for product details -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-body" id="modal-body">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

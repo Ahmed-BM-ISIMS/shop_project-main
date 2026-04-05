@@ -1,0 +1,160 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@stepup.com",
+      "password": "$2b$10$wZbaefzU2WEo2cz9qph4KO9GwG4AzQINoC0qmIYzYaIO96dou.88u",
+      "role": "admin",
+      "createdAt": "2023-12-01T00:00:00.000Z",
+      "orders": [
+        {
+          "orderId": "ORD1766131425671",
+          "items": [
+            {
+              "id": "3",
+              "name": "Puma RS-X³",
+              "price": 110,
+              "image": "images/products/puma_rsx3.webp",
+              "quantity": 1,
+              "stock": 20
+            }
+          ],
+          "total": 110,
+          "date": "2025-12-19T08:03:45.671Z",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "username": "mohamed",
+      "email": "mohamed@mail.com",
+      "password": "$2b$10$T/O/fN..CJgDlfdsWqqDuuthgFX/whpJiGxxkq.BXPkAkvR676ZTS",
+      "role": "customer",
+      "createdAt": "2025-12-04T18:43:06.042Z",
+      "cart": [],
+      "orders": [
+        {
+          "orderId": "ORD1764881550797",
+          "items": [
+            {
+              "id": "1",
+              "name": "Nike Air Max 270",
+              "price": 150,
+              "image": "images/products/nike_airmax_270.webp",
+              "quantity": 1,
+              "stock": 30
+            },
+            {
+              "id": "5",
+              "name": "Adidas NMD R1",
+              "price": 130,
+              "image": "images/products/adidas_nmd.webp",
+              "quantity": 1,
+              "stock": 18
+            },
+            {
+              "id": "9",
+              "name": "Skechers Go Walk 5",
+              "price": 75,
+              "image": "images/products/skechers_gowalk.webp",
+              "quantity": 1,
+              "stock": 28
+            }
+          ],
+          "total": 355,
+          "date": "2025-12-04T20:52:30.797Z",
+          "status": "completed"
+        },
+        {
+          "orderId": "ORD1764882010338",
+          "items": [
+            {
+              "id": "10",
+              "name": "Converse Chuck Taylor All Star",
+              "price": 55,
+              "image": "images/products/converse_chuck.webp",
+              "quantity": 1,
+              "stock": 35
+            }
+          ],
+          "total": 55,
+          "date": "2025-12-04T21:00:10.338Z",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "username": "ahmed",
+      "email": "ahmed@mail.com",
+      "password": "$2b$10$uI5A785yLelH/ir1.gMlgeZCLNo/8YrNgUq4XRbhd1EXP0TO5GvcG",
+      "role": "customer",
+      "createdAt": "2025-12-04T21:06:21.182Z",
+      "cart": [],
+      "orders": [
+        {
+          "orderId": "ORD1764882769370",
+          "items": [
+            {
+              "id": "15",
+              "name": "Nike Air Max Plus",
+              "price": 146.99,
+              "image": "images/products/Air_max_plus.jpg",
+              "quantity": 1,
+              "stock": 1
+            }
+          ],
+          "total": 146.99,
+          "date": "2025-12-04T21:12:49.370Z",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "username": "differential",
+      "email": "benmbarekahmed111@gmail.com",
+      "password": "$2b$10$wwNAdFUU6GgsSpTr.7kdm.1FfNT8seD.qHiupAtNXCR3/yr/octyi",
+      "role": "customer",
+      "createdAt": "2025-12-10T15:10:15.002Z",
+      "cart": []
+    },
+    {
+      "id": 5,
+      "username": "ahmed122",
+      "email": "benmbarekahmed1245@gmail.com",
+      "password": "$2b$10$H3yKd9OWSmMeQ1Zdtrv3Q.gGytD23nKrg.mip72e/vQqp8ZU0EM5a",
+      "role": "customer",
+      "createdAt": "2025-12-23T11:01:16.730Z",
+      "cart": [],
+      "orders": [
+        {
+          "orderId": "ORD1766487723408",
+          "items": [
+            {
+              "id": "3",
+              "name": "Puma RS-X³",
+              "price": 110,
+              "image": "images/products/puma_rsx3.webp",
+              "quantity": 1,
+              "stock": 20
+            },
+            {
+              "id": "1",
+              "name": "Nike Air Max 270",
+              "price": 150,
+              "image": "images/products/nike_airmax_270.webp",
+              "quantity": 2,
+              "stock": 29
+            }
+          ],
+          "total": 410,
+          "date": "2025-12-23T11:02:03.408Z",
+          "status": "completed"
+        }
+      ]
+    }
+  ]
+}
