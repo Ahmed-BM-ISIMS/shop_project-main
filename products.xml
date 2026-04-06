@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<products>
+  <product id="1">
+    <name>Nike Air Max 270</name>
+    <price>150</price>
+    <image>images/products/nike_airmax_270.webp</image>
+    <category>Men</category>
+    <stock>27</stock>
+    <description>Revolutionary cushioning with a large Air unit for all-day comfort.</description>
+    <brand>Nike</brand>
+    <color>Black</color>
+    <size>42</size>
+  </product>
+  <product id="2">
+    <name>Adidas Ultraboost 22</name>
+    <price>180</price>
+    <image>images/products/adidas_ultraboost.webp</image>
+    <category>Women</category>
+    <stock>26</stock>
+    <description>Responsive cushioning with energy-returning Boost technology.</description>
+    <brand>Adidas</brand>
+    <color>White</color>
+    <size>38</size>
+  </product>
+  <product id="3">
+    <name>Puma RS-X3</name>
+    <price>110</price>
+    <image>images/products/puma_rsx3.webp</image>
+    <category>Men</category>
+    <stock>18</stock>
+    <description>Bold design with chunky silhouette and superior comfort.</description>
+    <brand>Puma</brand>
+    <color>Blue</color>
+    <size>43</size>
+  </product>
+  <product id="4">
+    <name>Nike Air Force 1</name>
+    <price>90</price>
+    <image>images/products/nike_airforce1.webp</image>
+    <category>Men</category>
+    <stock>15</stock>
+    <description>Classic basketball style with durable leather construction.</description>
+    <brand>Nike</brand>
+    <color>White</color>
+    <size>41</size>
+  </product>
+  <product id="5">
+    <name>Adidas NMD R1</name>
+    <price>130</price>
+    <image>images/products/adidas_nmd.webp</image>
+    <category>Women</category>
+    <stock>17</stock>
+    <description>Modern running shoes with distinctive plug system.</description>
+    <brand>Adidas</brand>
+    <color>Pink</color>
+    <size>37</size>
+  </product>
+  <product id="6">
+    <name>New Balance 574</name>
+    <price>85</price>
+    <image>images/products/newbalance_574.webp</image>
+    <category>Men</category>
+    <stock>22</stock>
+    <description>Iconic silhouette with ENCAP cushioning technology.</description>
+    <brand>New Balance</brand>
+    <color>Grey</color>
+    <size>44</size>
+  </product>
+  <product id="7">
+    <name>Nike React Infinity Run</name>
+    <price>160</price>
+    <image>images/products/nike_react.webp</image>
+    <category>Sports</category>
+    <stock>12</stock>
+    <description>Engineered for a smooth, comfortable run with maximum support.</description>
+    <brand>Nike</brand>
+    <color>Black</color>
+    <size>42</size>
+  </product>
+  <product id="8">
+    <name>Asics Gel-Kayano 28</name>
+    <price>160</price>
+    <image>images/products/asics_kayano.jpg</image>
+    <category>Sports</category>
+    <stock>15</stock>
+    <description>Premium stability running shoes with advanced cushioning.</description>
+    <brand>Asics</brand>
+    <color>Blue</color>
+    <size>43</size>
+  </product>
+  <product id="9">
+    <name>Skechers Go Walk 5</name>
+    <price>75</price>
+    <image>images/products/skechers_gowalk.webp</image>
+    <category>Men</category>
+    <stock>27</stock>
+    <description>Lightweight walking shoes with responsive cushioning.</description>
+    <brand>Skechers</brand>
+    <color>Navy</color>
+    <size>42</size>
+  </product>
+  <product id="10">
+    <name>Converse Chuck Taylor All Star</name>
+    <price>55</price>
+    <image>images/products/converse_chuck.webp</image>
+    <category>Kids</category>
+    <stock>34</stock>
+    <description>Iconic canvas sneakers with classic style.</description>
+    <brand>Converse</brand>
+    <color>Red</color>
+    <size>35</size>
+  </product>
+  <product id="11">
+    <name>Vans Old Skool</name>
+    <price>65</price>
+    <image>images/products/vans_oldskool.webp</image>
+    <category>Kids</category>
+    <stock>20</stock>
+    <description>Classic skate shoes with durable canvas and suede.</description>
+    <brand>Vans</brand>
+    <color>Black</color>
+    <size>36</size>
+  </product>
+  <product id="12">
+    <name>Nike Revolution 6</name>
+    <price>65</price>
+    <image>images/products/nike_revolution.webp</image>
+    <category>Kids</category>
+    <stock>32</stock>
+    <description>Soft cushioning and breathable mesh for all-day comfort.</description>
+    <brand>Nike</brand>
+    <color>White</color>
+    <size>34</size>
+  </product>
+  <product id="13">
+    <name>Air Jordan 1 Retro High OG</name>
+    <price>185</price>
+    <image>images/products/AirJordan1RetroHighOG.jpg</image>
+    <category>Men</category>
+    <stock>10</stock>
+    <description>We've stripped back this AJ1 to the fundamentals. Premium leather and performance-ready details get a clean wash of Sail and Pale Ivory for elevated everyday wear</description>
+    <brand>Nike</brand>
+    <color>white</color>
+    <size>41</size>
+  </product>
+  <product id="14">
+    <name>Sabrina 3 "Twin"</name>
+    <price>135</price>
+    <image>images/products/Nike_sabrina.webp</image>
+    <category>Women</category>
+    <stock>20</stock>
+    <description>Sabrina Ionescuâs pursuit of excellence requires a shoe that can keep up with both her work ethic and will to win</description>
+    <brand>Nike</brand>
+    <color>Rose</color>
+    <size>38</size>
+  </product>
+  <product id="15">
+    <name>Nike Air Max Plus</name>
+    <price>146.99</price>
+    <image>images/products/Air_max_plus.jpg</image>
+    <category>Men</category>
+    <stock>10</stock>
+    <description>sbabet ta3 jboura kifek </description>
+    <brand>Nike</brand>
+    <color>Rainbow</color>
+    <size>42</size>
+  </product>
+  <product id="16">
+    <name>Christian Louboutin So Kate</name>
+    <price>795</price>
+    <image>images/products/So_Kate.jpg</image>
+    <category>Heels</category>
+    <stock>5</stock>
+    <description>The definitive stiletto with a dramatic 120mm pitch and signature red lacquered sole.</description>
+    <brand>Louboutin</brand>
+    <color>Black</color>
+    <size>38</size>
+  </product>
+  <product id="17">
+    <name>Christian Louboutin Kate</name>
+    <price>775</price>
+    <image>images/products/Kate.jpg</image>
+    <category>Heels</category>
+    <stock>8</stock>
+    <description>A more wearable version of the So Kate, offering a classic silhouette for everyday elegance.</description>
+    <brand>Louboutin</brand>
+    <color>Black</color>
+    <size>39</size>
+  </product>
+  <product id="18">
+    <name>Christian Louboutin Pigalle</name>
+    <price>745</price>
+    <image>images/products/Pigalle_Pump.jpg</image>
+    <category>Heels</category>
+    <stock>10</stock>
+    <description>Named after a famous Parisian district, this pump is a timeless icon of the Maison.</description>
+    <brand>Louboutin</brand>
+    <color>Black</color>
+    <size>37</size>
+  </product>
+  <product id="19">
+    <name>Christian Louboutin Iriza Sandal</name>
+    <price>825</price>
+    <image>images/products/Iriza_Sandal.jpg</image>
+    <category>Heels</category>
+    <stock>4</stock>
+    <description>An architectural d'Orsay cut-out design that beautifully frames the arch of the foot.</description>
+    <brand>Louboutin</brand>
+    <color>Black</color>
+    <size>38</size>
+  </product>
+  <product id="20">
+    <name>Christian Louboutin Loubigirl</name>
+    <price>845</price>
+    <image>images/products/Loubigirl_Pump.jpg</image>
+    <category>Heels</category>
+    <stock>6</stock>
+    <description>Minimalist ankle-strap sandal featuring clean lines and a sophisticated profile.</description>
+    <brand>Louboutin</brand>
+    <color>Black</color>
+    <size>37</size>
+  </product>
+  <product id="21">
+    <name>Christian Louboutin Follies Strass</name>
+    <price>1195</price>
+    <image>images/products/Follies_Strass.jfif</image>
+    <category>Heels</category>
+    <stock>3</stock>
+    <description>Exquisite mesh pump embellished with hand-placed crystals for a shimmering finish.</description>
+    <brand>Louboutin</brand>
+    <color>Silver</color>
+    <size>38</size>
+  </product>
+  <product id="22">
+    <name>Christian Louboutin Miss Sab</name>
+    <price>795</price>
+    <image>images/products/Miss_Sab.jpg</image>
+    <category>Heels</category>
+    <stock>7</stock>
+    <description>A modern pump featuring a slightly rounded toe and a stable, elegant heel.</description>
+    <brand>Louboutin</brand>
+    <color>Black</color>
+    <size>40</size>
+  </product>
+  <product id="23">
+    <name>Christian Louboutin Miss Z</name>
+    <price>895</price>
+    <image>images/products/Miss_Z.jpg</image>
+    <category>Heels</category>
+    <stock>5</stock>
+    <description>Sleek leather pump with a contemporary pointed-toe silhouette.</description>
+    <brand>Louboutin</brand>
+    <color>Black</color>
+    <size>38</size>
+  </product>
+  <product id="24">
+    <name>Christian Louboutin Miss Z Velvet</name>
+    <price>945</price>
+    <image>images/products/Miss_Z_velvet.jpg</image>
+    <category>Heels</category>
+    <stock>1</stock>
+    <description>Luxurious velvet finish on the classic Miss Z silhouette for evening wear.</description>
+    <brand>Louboutin</brand>
+    <color>Burgundy</color>
+    <size>39</size>
+  </product>
+  <product id="25">
+    <name>Christian Louboutin FannyLove Alta</name>
+    <price>995</price>
+    <image>images/products/FannyLove_alta.jpg</image>
+    <category>Heels</category>
+    <stock>4</stock>
+    <description>High-platform sandal designed for maximum impact and glamorous presence.</description>
+    <brand>Louboutin</brand>
+    <color>Red</color>
+    <size>37</size>
+  </product>
+</products>
